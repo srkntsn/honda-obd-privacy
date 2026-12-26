@@ -1,6 +1,6 @@
 # Honda OBD2 Diagnostics - Privacy Policy
 
-Last updated: December 25, 2026
+Last updated: December 26, 2026
 
 Honda OBD2 Diagnostics needs no account and does not send your name, location or chassis number (VIN) to the developer.
 
@@ -11,6 +11,12 @@ Vehicle and diagnostic data received from a compatible ELM327 adapter is process
 On Android, the app may request Bluetooth, nearby devices, location, Wi-Fi, and internet permissions only to discover and connect to compatible OBD2 adapters, communicate with the vehicle, and use Google Play services. Android may require location permission for Bluetooth discovery on some OS versions. The app does not use this permission to track or store the user's location.
 
 On Android, purchases are processed by Google Play Billing. Payment information is handled by Google and is not received or stored by the developer.
+
+**Honda Plus (Android, version 1.0.43 and later)**
+
+Honda Plus is an optional full-screen gauge display and a separate purchase, also processed by Google Play Billing. Its layout, its settings and the dates of the free trial are kept only on your device.
+
+Voice commands and dictated feedback open the speech recognition of your device (on most devices Google's). That service records and recognises your voice under its own privacy policy. The app has no microphone permission, receives only the recognised text and uses a voice command only on your device.
 
 On Android, the free version shows ads served by Google AdMob. AdMob may collect and use device identifiers (such as the Android advertising ID), IP address, and app interaction data to show and measure ads, as described in Google's privacy policy (https://policies.google.com/privacy) and "How Google uses information from sites or apps that use our services" (https://policies.google.com/technologies/partner-sites). Where required, the app asks for consent through Google's consent form before personalized ads are shown. Pro users do not see ads.
 
@@ -30,7 +36,7 @@ On iOS, purchases (subscriptions and the lifetime option) are processed by Apple
 
 **Sending data for support (optional, Android only)**
 
-After the first scan of the control units the app asks once: "Allow sending data to help support". Unless you choose "Allow", nothing is sent, the app works the same and the question does not come back. If you allow it, finished scans are sent to us by themselves; without internet they wait on your phone and are sent later. You can switch this on or off in the settings at any time. The legal basis is your consent. The purpose is to learn which control unit answers what at which address, so that we can improve the app's vehicle support and fix faults.
+At its first start (in older versions after the first scan of the control units) the app asks whether you want to share data to help support. Unless you choose "Share data" ("Allow" in older versions), nothing is sent and the app works the same. If you go back without answering, it asks once more at the next start. If you allow it, finished scans are sent to us by themselves; without internet they wait on your phone and are sent later. You can switch this on or off in the settings at any time. The legal basis is your consent. The purpose is to learn which control unit answers what at which address, so that we can improve the app's vehicle support and fix faults.
 
 What is sent: app name and version, the phone's operating system (Android or iOS), the make, model, year, engine and fuel type you chose, the protocol, the adapter's type text, the addresses of the control units and their replies to read requests (fault codes, part and software numbers), reply times and a random record number. If you allowed sending, on a diesel the identity of the engine control unit (part, hardware and software numbers) and the values of the particulate filter (DPF) are also read during a scan and sent. With the record we keep only the day it arrived, not the time.
 
@@ -54,9 +60,15 @@ Honda OBD2 Diagnostics hesap istemez; adinizi, konumunuzu veya sasi numaranizi g
 
 **Yapay zekâ arıza kodu açıklaması (isteğe bağlı).** Kullanıcı bir arıza kodunu açıp yapay zekâ açıklaması istediğinde ve uygulamadaki onay penceresinde izin verdiyse, uygulama arıza kodunu, kısa açıklamasını, araç markasını, uygulama dilini ve rastgele bir kurulum kimliğini sunucumuza (ai.turcoder26.com, Cloudflare) gönderir. Sunucu kod, açıklama, marka ve dili Anthropic, PBC'ye iletir; açıklamayı Anthropic'in Claude modeli yazar. Kurulum kimliği Anthropic'e gönderilmez; cihazdan veya kullanıcıdan türetilmeyen rastgele bir değerdir ve yalnızca günlük kullanım sınırı için kullanılır, 48 saat sonra silinir. Açıklamalar kimlik olmadan koda göre en fazla 30 gün önbellekte tutulur. Kullanıcı bir açıklamayı hatalı diye bildirirse bildirim ve açıklama en fazla 180 gün saklanır. Ad, e-posta, konum, şasi numarası veya canlı araç verisi gönderilmez. Kullanıcı onayı uygulamada istediği zaman geri alabilir; sonrasında hiçbir şey gönderilmez.
 
+**Honda Plus (Android, 1.0.43 ve sonrası)**
+
+Honda Plus, isteğe bağlı tam ekran gösterge ekranıdır ve ayrı satın alınır; ödeme yine Google Play üzerinden yapılır. Ekran düzeni, ayarları ve ücretsiz deneme tarihleri yalnızca cihazında tutulur.
+
+Sesli komutlar ve sesle yazdırılan geri bildirim, cihazının kendi konuşma tanıma hizmetini açar (çoğu cihazda Google'ınki). Sesini bu hizmet kendi gizlilik politikasına göre kaydeder ve yazıya çevirir. Uygulamanın mikrofon izni yoktur, yalnızca tanınan yazıyı alır ve sesli komutu yalnızca cihazında kullanır.
+
 **Destek için veri gönderimi (isteğe bağlı, yalnızca Android)**
 
-Uygulama, ilk beyin taramasından sonra bir kez "Destek için veri gönderimine izin ver" diye sorar. "İzin ver" demezsen hiçbir şey gönderilmez, uygulama aynı şekilde çalışır ve soru tekrar gelmez. İzin verirsen biten taramalar kendiliğinden bize gönderilir; internet yoksa telefonunda bekler ve sonra gönderilir. İzni Ayarlar bölümünden istediğin zaman açıp kapatabilirsin. Dayanağımız senin onayındır. Amacımız, hangi beynin hangi adreste ne cevap verdiğini öğrenip uygulamanın araç desteğini geliştirmek ve hataları gidermektir.
+Uygulama, ilk açılışta (eski sürümlerde ilk beyin taramasından sonra) destek için veri paylaşmak isteyip istemediğini sorar. "Veri paylaş" (eski sürümlerde "İzin ver") demezsen hiçbir şey gönderilmez ve uygulama aynı şekilde çalışır. Cevap vermeden geri dönersen bir sonraki açılışta bir kez daha sorulur. İzin verirsen biten taramalar kendiliğinden bize gönderilir; internet yoksa telefonunda bekler ve sonra gönderilir. İzni Ayarlar bölümünden istediğin zaman açıp kapatabilirsin. Dayanağımız senin onayındır. Amacımız, hangi beynin hangi adreste ne cevap verdiğini öğrenip uygulamanın araç desteğini geliştirmek ve hataları gidermektir.
 
 Gönderilenler: uygulama adı ve sürümü, telefonun işletim sistemi (Android veya iOS), seçtiğin marka, model, yıl, motor ve yakıt tipi, kullanılan protokol, adaptörün tip bilgisi, beyinlerin adresleri ve okuma isteklerine verdikleri cevaplar (arıza kodları, parça ve yazılım numaraları), cevap süreleri ve rastgele üretilen bir kayıt numarası. İzin verdiysen dizel araçta tarama sırasında motor beyninin kimliği (parça, donanım ve yazılım numaraları) ve partikül filtresi (DPF) değerleri de okunur ve gönderilir. Kaydın yanında yalnızca geldiği gün tutulur, saat tutulmaz.
 
